@@ -1,0 +1,17 @@
+{
+  "name": "medlocate-pharmacy",
+  "version": "1.0.0",
+  "private": true,
+  "description": "Medical Shop Medicine Locator with AI Assistant and Expiry Notification System (React + MongoDB)",
+  "scripts": {
+    "install:all": "npm install --prefix server && npm install --prefix client",
+    "dev": "concurrently \"npm run dev --prefix server\" \"npm run dev --prefix client\"",
+    "start": "npm run build --prefix client && node server/server.js",
+    "server": "npm run dev --prefix server",
+    "client": "npm run dev --prefix client",
+    "build": "npm run build --prefix client"
+  },
+  "devDependencies": {
+    "concurrently": "^9.1.2"
+  }
+}
